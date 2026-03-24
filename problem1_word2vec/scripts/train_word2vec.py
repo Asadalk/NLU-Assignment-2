@@ -7,12 +7,15 @@ from pathlib import Path
 
 from gensim.models import Word2Vec
 
-CORPUS_PATH = Path("dataset/corpus.txt")
-OUT_DIR = Path("dataset")
+ROOT = Path(__file__).resolve().parents[2]
+P1_ROOT = ROOT / "problem1_word2vec"
+CORPUS_PATH = ROOT / "dataset/corpus.txt"
+OUT_DIR = P1_ROOT / "outputs"
+MODELS_DIR = P1_ROOT / "models"
 EXP_CSV = OUT_DIR / "w2v_experiments.csv"
 BEST_TXT = OUT_DIR / "w2v_best_models.txt"
-CBOW_MODEL = OUT_DIR / "cbow.model"
-SKIP_MODEL = OUT_DIR / "skipgram.model"
+CBOW_MODEL = MODELS_DIR / "cbow.model"
+SKIP_MODEL = MODELS_DIR / "skipgram.model"
 
 
 @dataclass
@@ -102,6 +105,7 @@ def save_experiments(rows: list[Trial], path: Path) -> None:
 
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    MODELS_DIR.mkdir(parents=True, exist_ok=True)
 
     print("Loading corpus...")
     sentences = load_corpus(CORPUS_PATH)

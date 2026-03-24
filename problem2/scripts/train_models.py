@@ -15,8 +15,12 @@ SEED = 31
 random.seed(SEED)
 torch.manual_seed(SEED)
 
-NAMES_PATH = Path("TrainingNames.txt")
-RESULTS_DIR = Path("problem2/results")
+ROOT = Path(__file__).resolve().parents[2]
+P2_ROOT = ROOT / "problem2"
+NAMES_PATH = ROOT / "TrainingNames.txt"
+MODELS_DIR = P2_ROOT / "models"
+LOGS_DIR = P2_ROOT / "logs"
+OUTPUTS_DIR = P2_ROOT / "outputs"
 
 BATCH_SIZE = 64
 EPOCHS = 22
@@ -208,13 +212,13 @@ def train_model(tag: str, model, train_loader, val_loader, stoi, itos):
         if va < best:
             best = va
             bad = 0
-            torch.save(model.state_dict(), RESULTS_DIR / f"{tag}.pt")
+            torch.save(model.state_dict(), MODELS_DIR / f"{tag}.pt")
         else:
             bad += 1
             if bad >= 5:
                 break
 
-    model.load_state_dict(torch.load(RESULTS_DIR / f"{tag}.pt", map_location=DEVICE))
+    model.load_state_dict(torch.load(MODELS_DIR / f"{tag}.pt", map_location=DEVICE))
 
     generated = [sample_name(model, stoi, itos, temperature=0.8 + 0.2 * random.random()) for _ in range(300)]
     return history, generated
@@ -228,7 +232,9 @@ def novelty_diversity(generated: list[str], train_set: set[str]):
 
 
 def main():
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    MODELS_DIR.mkdir(parents=True, exist_ok=True)
+    LOGS_DIR.mkdir(parents=True, exist_ok=True)
+    OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
 
     names = load_names(NAMES_PATH)
     train_names, val_names = split_data(names)
@@ -251,12 +257,12 @@ def main():
 
     for tag, net in vault.items():
         hist, gen = train_model(tag, net, train_loader, val_loader, stoi, itos)
-        (RESULTS_DIR / f"{tag}_samples.txt").write_text("\n".join(gen) + "\n", encoding="utf-8")
-        (RESULTS_DIR / f"{tag}_history.json").write_text(json.dumps(hist, indent=2), encoding="utf-8")
+        (OUTPUTS_DIR / f"{tag}_samples.txt").write_text("\n".join(gen) + "\n", encoding="utf-8")
+        (LOGS_DIR / f"{tag}_history.json").write_text(json.dumps(hist, indent=2), encoding="utf-8")
 
         nov, div = novelty_diversity(gen, train_set)
         pcount = count_params(net)
-        pth = RESULTS_DIR / f"{tag}.pt"
+        pth = MODELS_DIR / f"{tag}.pt"
         summary[tag] = {
             "best_val_loss": min(h["val"] for h in hist),
             "params": pcount,
@@ -270,8 +276,8 @@ def main():
     ranking = sorted(summary.items(), key=lambda kv: (kv[1]["best_val_loss"], -kv[1]["novelty_rate"]))
     summary["best_model"] = ranking[0][0]
 
-    (RESULTS_DIR / "metrics.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print("Saved training artifacts in problem2/results")
+    (OUTPUTS_DIR / "metrics.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print("Saved training artifacts in problem2/{models,logs,outputs}")
 
 
 if __name__ == "__main__":

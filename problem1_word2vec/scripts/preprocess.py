@@ -6,11 +6,13 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
 
-RAW_DIR = Path("dataset/raw")
-CORPUS_FILE = Path("dataset/corpus.txt")
-STATS_FILE = Path("dataset/data_stats.txt")
-WORDCLOUD_FILE = Path("dataset/wordcloud.png")
-WORD_FREQ_FILE = Path("dataset/word_frequency_top200.txt")
+ROOT = Path(__file__).resolve().parents[2]
+P1_ROOT = ROOT / "problem1_word2vec"
+RAW_DIR = ROOT / "dataset/raw"
+CORPUS_FILE = ROOT / "dataset/corpus.txt"
+STATS_FILE = ROOT / "dataset/data_stats.txt"
+WORDCLOUD_FILE = P1_ROOT / "outputs/wordcloud.png"
+WORD_FREQ_FILE = P1_ROOT / "outputs/word_frequency_top200.txt"
 
 FIXED_BOILERPLATE = {
     "iit jodhpur home page",
@@ -162,6 +164,11 @@ def build_clean_documents():
 
 
 def write_outputs(records):
+    CORPUS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    WORDCLOUD_FILE.parent.mkdir(parents=True, exist_ok=True)
+    WORD_FREQ_FILE.parent.mkdir(parents=True, exist_ok=True)
+
     token_docs = [row["tokens"] for row in records]
     drop_tokens = dynamic_boilerplate(token_docs, threshold=0.85)
 

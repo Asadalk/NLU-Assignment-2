@@ -6,17 +6,20 @@ from pathlib import Path
 import torch
 from gensim.models import Word2Vec
 
-DATASET_DIR = Path("dataset")
-SCRATCH_DIR = DATASET_DIR / "scratch_word2vec"
+ROOT = Path(__file__).resolve().parents[2]
+DATASET_DIR = ROOT / "dataset"
+P1_ROOT = ROOT / "problem1_word2vec"
+MODELS_DIR = P1_ROOT / "models"
+OUTPUTS_DIR = P1_ROOT / "outputs"
 
-CBOW_MODEL_PATH = DATASET_DIR / "cbow.model"
-SKIP_MODEL_PATH = DATASET_DIR / "skipgram.model"
-SCRATCH_CBOW_PATH = SCRATCH_DIR / "scratch_cbow.pt"
-SCRATCH_SKIP_PATH = SCRATCH_DIR / "scratch_skipgram.pt"
+CBOW_MODEL_PATH = MODELS_DIR / "cbow.model"
+SKIP_MODEL_PATH = MODELS_DIR / "skipgram.model"
+SCRATCH_CBOW_PATH = MODELS_DIR / "scratch_cbow.pt"
+SCRATCH_SKIP_PATH = MODELS_DIR / "scratch_skipgram.pt"
 
-OUT_TXT = DATASET_DIR / "word2vec_comparison.txt"
-OUT_JSON = DATASET_DIR / "word2vec_comparison.json"
-FORM_JSON = DATASET_DIR / "form_answers_p1.json"
+OUT_TXT = OUTPUTS_DIR / "word2vec_comparison.txt"
+OUT_JSON = OUTPUTS_DIR / "word2vec_comparison.json"
+FORM_JSON = OUTPUTS_DIR / "form_answers_p1.json"
 
 QUERY_WORDS = ["research", "student", "phd", "exam", "course"]
 
@@ -61,7 +64,7 @@ def run_analogies(model: Word2Vec):
 
 
 def top10_frequency() -> list[tuple[str, int]]:
-    path = DATASET_DIR / "word_frequency_top200.txt"
+    path = OUTPUTS_DIR / "word_frequency_top200.txt"
     rows = []
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line.strip():
@@ -100,6 +103,8 @@ def corpus_size_mb() -> float:
 
 
 def main() -> None:
+    OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
+
     cbow = Word2Vec.load(str(CBOW_MODEL_PATH))
     skip = Word2Vec.load(str(SKIP_MODEL_PATH))
     scbow = torch.load(SCRATCH_CBOW_PATH, map_location="cpu")

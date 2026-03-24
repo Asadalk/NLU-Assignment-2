@@ -3,7 +3,8 @@ from __future__ import annotations
 import random
 from pathlib import Path
 
-OUT_FILE = Path("TrainingNames.txt")
+ROOT = Path(__file__).resolve().parents[2]
+OUT_FILE = ROOT / "TrainingNames.txt"
 TARGET = 1000
 SEED = 31
 

@@ -15,8 +15,11 @@ SEED = 31
 random.seed(SEED)
 torch.manual_seed(SEED)
 
-CORPUS_PATH = Path("dataset/corpus.txt")
-OUT_DIR = Path("dataset/scratch_word2vec")
+ROOT = Path(__file__).resolve().parents[2]
+P1_ROOT = ROOT / "problem1_word2vec"
+CORPUS_PATH = ROOT / "dataset/corpus.txt"
+MODELS_DIR = P1_ROOT / "models"
+REPORTS_DIR = P1_ROOT / "reports"
 
 VECTOR_SIZE = 300
 WINDOW = 5
@@ -172,7 +175,8 @@ def cosine_neighbors(word: str, blob: dict, k: int = 5) -> list[tuple[str, float
 
 
 def main() -> None:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    MODELS_DIR.mkdir(parents=True, exist_ok=True)
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
 
     sentences = read_corpus(CORPUS_PATH)
     vocab = craft_vocab(sentences, min_count=MIN_COUNT)
@@ -187,8 +191,8 @@ def main() -> None:
     cbow_like = train_one_model("scratch-cbow", pairs, noise, len(vocab.itos))
     skipgram_like = train_one_model("scratch-skipgram", pairs, noise, len(vocab.itos))
 
-    cbow_path = OUT_DIR / "scratch_cbow.pt"
-    skip_path = OUT_DIR / "scratch_skipgram.pt"
+    cbow_path = MODELS_DIR / "scratch_cbow.pt"
+    skip_path = MODELS_DIR / "scratch_skipgram.pt"
     save_vectors(cbow_like["model"], vocab, cbow_path)
     save_vectors(skipgram_like["model"], vocab, skip_path)
 
@@ -208,8 +212,8 @@ def main() -> None:
     summary["scratch_cbow_neighbors"] = cosine_neighbors(probe, {"itos": vocab.itos, "vectors": cbow_like["model"].in_emb.weight.detach()})
     summary["scratch_skipgram_neighbors"] = cosine_neighbors(probe, {"itos": vocab.itos, "vectors": skipgram_like["model"].in_emb.weight.detach()})
 
-    (OUT_DIR / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(f"saved scratch models in {OUT_DIR}")
+    (REPORTS_DIR / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(f"saved scratch models in {MODELS_DIR}")
 
 
 if __name__ == "__main__":

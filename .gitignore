@@ -1,3 +1,4 @@
 .venv/
 .venv1/
+echo ".venv311/" >> .gitignore
 B23CM1008-A2/

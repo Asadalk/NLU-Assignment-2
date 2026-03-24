@@ -1,0 +1,39 @@
+WORD2VEC COMPARISON
+Corpus size (MB): 3.6903
+Probe word: lectures
+
+Top-10 frequency words:
+  lectures: 11260
+  introduction: 3083
+  material: 2540
+  energy: 2234
+  title: 2211
+  type: 2191
+  outcomes: 1983
+  elective: 1978
+  number: 1930
+  materials: 1906
+
+Nearest neighbors (CBOW):
+  research: []
+  student: [('should', 0.9226601123809814), ('after', 0.912968635559082), ('authority', 0.9109850525856018), ('already', 0.9075784087181091), ('before', 0.905341625213623)]
+  phd: [('ph', 0.9297314286231995), ('btech', 0.9108619689941406), ('mtech', 0.9010584950447083), ('engg', 0.8692881464958191), ('andarchitecture', 0.8643903732299805)]
+  exam: [('exo', 0.9831663966178894), ('quiz', 0.9824375510215759), ('myself', 0.9820462465286255), ('sirnas', 0.9819151759147644), ('bds', 0.9794458150863647)]
+  course: []
+
+Nearest neighbors (Skip-gram):
+  research: []
+  student: [('should', 0.7489203214645386), ('her', 0.7461885809898376), ('visiting', 0.7430554032325745), ('registered', 0.7398958802223206), ('advise', 0.7287576198577881)]
+  phd: [('departmen', 0.8215789794921875), ('btech', 0.820497453212738), ('mtech', 0.8138415813446045), ('yes', 0.8084497451782227), ('amd', 0.7958422899246216)]
+  exam: [('quiz', 0.9580581784248352), ('dining', 0.9535815715789795), ('nss', 0.953126847743988), ('ping', 0.9522698521614075), ('hg', 0.9522675275802612)]
+  course: []
+
+Analogies (CBOW):
+  ug:btech::pg:? -> [('booklet', 0.87044358253479), ('mtech', 0.8647586107254028), ('july', 0.8196921348571777)]
+  student:course::research:? -> []
+  mtech:pg::btech:? -> [('booklet', 0.8954026699066162), ('july', 0.8900750279426575), ('associate', 0.871792733669281)]
+
+Analogies (Skip-gram):
+  ug:btech::pg:? -> [('infrastrcuture', 0.8031637668609619), ('yr', 0.7906177639961243), ('msc', 0.7878334522247314)]
+  student:course::research:? -> []
+  mtech:pg::btech:? -> [('highlights', 0.8202148079872131), ('already', 0.8098558187484741), ('infrastrcuture', 0.7986610531806946)]

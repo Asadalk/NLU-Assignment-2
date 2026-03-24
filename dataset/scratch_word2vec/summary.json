@@ -1,0 +1,54 @@
+{
+  "vector_size": 300,
+  "window": 5,
+  "negative_k": 5,
+  "epochs": 1,
+  "lr": 0.03,
+  "scratch_cbow_final_loss": 2.8983904393259685,
+  "scratch_skipgram_final_loss": 2.896349129002889,
+  "probe_word": "jodhpur",
+  "scratch_cbow_neighbors": [
+    [
+      "page",
+      0.3930479884147644
+    ],
+    [
+      "tapping",
+      0.38625568151474
+    ],
+    [
+      "instagram",
+      0.37919577956199646
+    ],
+    [
+      "rajasthan",
+      0.3790815770626068
+    ],
+    [
+      "iteration",
+      0.3619278371334076
+    ]
+  ],
+  "scratch_skipgram_neighbors": [
+    [
+      "ug",
+      0.3917032480239868
+    ],
+    [
+      "page",
+      0.37921273708343506
+    ],
+    [
+      "hss",
+      0.37656527757644653
+    ],
+    [
+      "nagaur",
+      0.3444506824016571
+    ],
+    [
+      "dean",
+      0.339630663394928
+    ]
+  ]
+}

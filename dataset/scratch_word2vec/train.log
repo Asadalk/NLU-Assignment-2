@@ -1,0 +1,5 @@
+scratch training corpus sentences: 61
+scratch vocab size: 20753
+scratch-cbow   | epoch 01 | loss 2.8984
+scratch-skipgram | epoch 01 | loss 2.8963
+saved scratch models in dataset/scratch_word2vec

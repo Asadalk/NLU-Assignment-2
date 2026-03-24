@@ -1,0 +1,26 @@
+Loading corpus...
+Total sentences: 61
+Architecture: cbow
+  [01/8] size=100 window=4 neg=5
+  [02/8] size=100 window=4 neg=10
+  [03/8] size=100 window=6 neg=5
+  [04/8] size=100 window=6 neg=10
+  [05/8] size=200 window=4 neg=5
+  [06/8] size=200 window=4 neg=10
+  [07/8] size=200 window=6 neg=5
+  [08/8] size=200 window=6 neg=10
+  Best cbow: size=100, window=6, neg=5, loss/1k=21632.905738
+Architecture: skipgram
+  [01/8] size=100 window=4 neg=5
+  [02/8] size=100 window=4 neg=10
+  [03/8] size=100 window=6 neg=5
+  [04/8] size=100 window=6 neg=10
+  [05/8] size=200 window=4 neg=5
+  [06/8] size=200 window=4 neg=10
+  [07/8] size=200 window=6 neg=5
+  [08/8] size=200 window=6 neg=10
+  Best skipgram: size=100, window=4, neg=5, loss/1k=97427.721311
+Saved: dataset/cbow.model
+Saved: dataset/skipgram.model
+Saved: dataset/w2v_experiments.csv
+Saved: dataset/w2v_best_models.txt

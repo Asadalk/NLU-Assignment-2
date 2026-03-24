@@ -1,0 +1,144 @@
+
+IIT Jodhpur Home Page
+  हिन्दी  | Sitemap
+
+    Home
+    People
+    Recruitment
+    Research
+    Academic Programs
+    Laboratories
+    Calender
+    Contact
+
+IIT Jodhpur
+Electrical Engineering
+
+    Home
+    Research
+    Ongoing Projects
+
+Ongoing Projects
+Title	PI/Co-PI	Funding Agency	Year of Completion 	Technology Track
+A Programmable CMOS image sensor for high speed, low power and low noise applications (Funded) 	Amandeep
+Kaur, (PI) 	SERB 	Dec 2020-Dec2022  	Analog and mixed
+signals circuits or
+VLSI Systems
+A Robust Visual Positioning System 	Himanshu Kumar (PI) 	SERB 	2023 	Signal and Image Processing
+Achieving Collaborative Missions via Distributed Coordination and Control of Autonomous Multi-Vehicle System 	Anoop Jain, (PI) 	IIT JODHPUR 	2024 	 
+AI/ML, IoT, and Wireless Practice Advisory 	Dr. Sandeep Kumar Yadav (PI) 	Spanidea Systems Pvt. Ltd. Bengaluru 	February, 2021 (2 Years) 	 
+An endoscopic camera system (Approved) 	Amandeep
+Kaur, (PI) 	BIRAC 	  	Analog and mixed
+signals circuits or VLSI
+Systems
+An Interdisciplinary study of Technologically Manipulated Information: Its ecosystem and its psycho-social impact 	Rajendra Nagar (CO-PI) 	ICSSR 	2024 	Computer Vision and Machine Learning
+Animatable Human 3D Surface Reconstruction from Partial 3D Scans 	Rajendra Nagar (PI) 	IIT JODHPUR 	2024 	3D Computer Vision and Geometry Processing
+Compact Modeling and Simulations of Nano-Scale Devices 	Harshit Agarwal, (PI) 	IIT JODHPUR 	2023 	Nanotechnology
+Data-driven Haptic Modeling and Rendering of Normal Interactions on Inhomogeneous Viscoelastic Deformable Objects 	Dr. Amit Bhardwaj (PI) 	DST-SERB 	Dec 2022 	Computer Haptics
+Design and Development of NavIC Receiver
+
+	Arun Kumar Singh, PI 	Ministry of Electronics and Information Technology, Government of India 	2020 	Technologies for Sustainability
+Design and Development of Substrate Integrated Waveguide (SIW) and Empty SIW (ESIW) Based RF-Microwave Components
+
+	Arani Ali Khan, PI 	SERB 	2022 	5G&Beyond Communication
+Design, fabrication and characterization of all-fiber Multimode Interference (MMI) devices for generating highly pure Laguerre-Gaussian (LG) modes in free-space 	Nitin Bhatia (PI) 	SERB-DST 	Dec 2022 	5G&BEYOND COMMUNICATIONS
+Development of Cognitive Cyber-Physical System (C2PS) testbed 	Dr. Sandeep Kumar Yadav (PI) Dr. Aashish Mathur (Co-PI) 	C3iHub, IIT Kanpur 	3 years 	CPS
+Development of low cost sensors for monitoring of odours in ambient air
+
+	Mahesh Kumar, PI 	SERB 	2022 	Nanoelectronics and ICs
+Development of System to Mitigate Second Order Harmonic Ripple in AC/DC Microgrid using Advanced Control Techniques
+
+	Deepak Fulwani, PI 	SERB 	2023 	Cyber-Physical Systems
+Establishment of AI-Based Platform to Monitor and Identify Smell Taste and Key Covid19 Erapeutic Hotspots 	Amandeep Kaur, (PI) 	DST 	Dec 2021 	AIoT
+Experimental Investigation and Performance Evaluation of HARQ Technique for Free-Space Optical Communication Systems
+
+	Aashish Mathur, PI 	SERB 	2022 	5G&Beyond Communication
+Experimental Investigation and Performance Evaluation of Visible Light Communication Systems 	Ashish Mathur (PI) 	IIT JODHPUR 	2023 	Communication System
+Gate All Around Steep Slope Transistors 	Harshit Agarwal, (PI) 	DST  	2024 	 
+Haptic Camera: Inter-relationship between Different Sensing Modalities for Textured Surfaces 	Amit Bhardwaj (PI) 	Seed Grant IIT Jodhpur 	March. 2022- March. 2025 	5G&BEYOND
+COMMUNICATIONS
+Haptics Based Medical Simulator for Abdomen Palpation and Pulse Behavior 	Rajendra Nagar (CO-PI) 	TIH IIT Jodhpur 	2024 	3D Computer Vision and Robotics
+High Performance Low Voltage Flexible Organic Field-Effect Transistors for Circuit and Sensing Applications
+
+	Shree Prakash Tiwari, PI 	SERB 	2021 	Nanoelectronics and ICs
+Hub and Spoke Consortia for e2W and e3W Electric Drives-Design Development of Prototyping of Advanced IM and Synchronous Reluctance Drives and Vehicle Integration for e2W and e3W Applications
+
+	Deepak Fulwani, Co-PI
+
+(Consortium Project)
+
+	Department of Heavy Industry, Government of India 	2020 	Cyber-Physical Systems
+Human perception driven on-chip compression for power efficient CMOS image sensors (Approved) 	 Dr. Amandeep
+Kaur 	MSME  	  	Analog and mixed
+signals circuits or
+VLSI Systems 
+Investigation on Planar Horn Antenna using Substrate Integrated Waveguide (SIW) Technology
+
+	Soumava Mukherjee, PI
+
+	IIT Jodhpur 	2021 	5G&Beyond Communication
+Object Based Spatial 3D Audio Rendering for Augmented and Virtual Reality Applications 	Manish Narwaria, (PI) 	SERB 	2022 	Augmented and virtual reality
+Perception-Theoretic Approach for Quantifying Robustness of Machine Learning Models 	Manish Narwaria,
+
+(PI) 	SERB 	2024 	Signal processing and machine learning
+Photometry based Biomedical Analyzer
+
+	Arpit Khandelwal (PI) 	Johari Digital Healthcare Pvt. Ltd 	2023 	Analog and mixed signals circuits or VLSI Systems
+Point of use and in-line coliform sensors for smart water management
+
+	PI- Dr. Meenu Chhabra and Co-PI - Dr. Arpit Khandelwal, Dr. Saakshi Dhanekar, Dr. kamaljit Rangra, Dr. Ravi Bhandari and Dr. Raviraj Vankayala 	Jal Shakti Ministry, GoI 	2023 	Sensors
+Real-Time 3D Scene Reconstruction and Localization of Autonomous Ground Vehicles in Unknown Environments 	Rajendra Nagar (PI) 	TIH IIT Jodhpur 	2025 	3D Computer Vision and Robotics
+Reflection Symmetry Based 3D Surface Reconstruction and Restoration from Partial Point Cloud 	Rajendra Nagar (PI) 	SERB 	2023 	3D Computer Vision and Geometry Processing
+Secure and Robust Coordination and Control of Autonomous Multi-Vehicle Systems with Desired Constraints
+
+	Anoop Jain,
+(PI) 	DST - SERB  	 2022 	 Cyber-Physical
+Systems
+Special Manpower development Program for Chips to System Design (SMDP-C2SD)/ Design of a Sensor Signal Conditioning System (I) & Multiprocessor Scheduling Alogrithms using Control Theoretic Approach (II)
+
+	Shree Prakash Tiwari, PI 	Department of Electronics and Information Technology 	2020 	Nanoelectronics and ICs
+Substate Integrated Coaxial Line (SICL) based Circuits and Systems for Millimeter Wave Application
+
+	Soumava Mukherjee, PI 	Department of Science Technology (DST) - INSPIRE, Government of India 	2022 	5G&Beyond Communication
+Telepresence and Teleaction System for Robot Assisted Dentistry 	Dr. Amit Bhardwaj (PI)  	IHFC IIT Delhi  	December 2020-
+December 2022  	Robot Technology
+Unified Modeling and Design of High Voltage Transistors 	Harshit Agarwal (PI) 	SERB  	2023 
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+IIT Jodhpur Facebook Page
+IIT Jodhpur Twitter Page
+IIT Jodhpur You tube Channel
+IIT Jodhpur Instagram Page
+IIT Jodhpur Linkedin Page
+G20 India 2023
+75 Azadi Ka Amrit Mahotsav
+Prime Minister's Research Fellowship (PMRF)
+Vidya Lakshmi Fulfilling Educational Aspirations
+National Commission for Women (NCW) Helpline
+National Anti-Ragging Monitoring Agency
+india.gov.in National portal of India
+
+Copyright © 2025 All Rights Reserved | This Portal is Owned, Designed, and Developed by Digital Infrastructure & Automation, IIT Jodhpur.  N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+
+For any comments/enquiries/feedback, please email the WIM.
+Last Updated : 13 Mar 2026 - 03:28 PM
+arrow_downward

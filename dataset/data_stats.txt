@@ -1,0 +1,9 @@
+DATASET PREPARATION STATISTICS
+Total documents: 61
+Total tokens: 463153
+Vocabulary size: 20753
+Sources used:
+  - academic_regulation: 1
+  - course_syllabus: 3
+  - faculty_profile: 1
+  - website_pages: 56

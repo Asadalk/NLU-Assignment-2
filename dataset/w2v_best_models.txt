@@ -1,0 +1,2 @@
+cbow: size=100, window=6, negative=5, loss=21632.905738
+skipgram: size=100, window=4, negative=5, loss=97427.721311

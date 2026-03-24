@@ -1,0 +1,9 @@
+gensim==4.4.0
+matplotlib==3.10.8
+numpy==2.4.3
+scikit-learn==1.8.0
+scipy==1.17.1
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+torchaudio==2.11.0+cpu
+wordcloud==1.9.6
